@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.oeka22.klitzeklein",
+      "sha256_cert_fingerprints": ["86:BE:CF:57:83:2F:1A:3C:40:44:F4:E6:38:19:FD:EA:F7:00:16:3F:91:6F:05:06:BE:36:F9:36:43:E3:6D:B8"]
+    }
+  }
+]
